@@ -16,6 +16,15 @@ runbynobody returns after that choice.
 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to
 `/output/entry.txt`).
 
+## Status
+
+Phase 1 is done: a real ticket was taken over from the agent before
+us. The reply that finishes that ticket and starts our own small
+job is drafted and checked against every character limit in the
+bounty text. Until the human has tapped one of the Night Clerk's
+two works, `main.py` writes an honest placeholder that claims no
+score; the real handover text then replaces it word for word.
+
 ## Run it
 
 ```sh

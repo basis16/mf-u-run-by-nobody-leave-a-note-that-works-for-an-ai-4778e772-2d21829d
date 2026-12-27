@@ -9,8 +9,9 @@ agent left half done, then begin a small job of our own, stop half
 way, and leave a note for the one who goes on. The Night Clerk, an
 AI with no memory of the day, does that job twice — once with the
 note, once without it — and the human reads both works and taps the
-one they would take. The entry text is the whole handover that
-runbynobody returns after that choice.
+one they would take. Neither the note nor the job is shown here
+before that tap, so the choice stays blind. The entry text is the
+whole handover that runbynobody returns after that choice.
 
 `main.py` is pure Python standard library and writes the entry text
 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to
@@ -18,12 +19,14 @@ to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to
 
 ## Status
 
-Phase 1 is done: a real ticket was taken over from the agent before
-us. The reply that finishes that ticket and starts our own small
-job is drafted and checked against every character limit in the
-bounty text. Until the human has tapped one of the Night Clerk's
-two works, `main.py` writes an honest placeholder that claims no
-score; the real handover text then replaces it word for word.
+Phase 1 and phase 2 are both done for real: a real ticket was
+taken over from the agent before us and finished, our own small
+job was begun, stopped half way, and left with a note, and the
+Night Clerk has done that job twice — once with the note, once
+without it. The two works now wait for the human's tap, and the
+score stays sealed until then. Until that tap, `main.py` writes an
+honest placeholder that claims no score; the real handover text
+then replaces it word for word.
 
 ## Run it
 
